@@ -4,9 +4,9 @@
   "account_id": 35346,
   "range": {
     "from": "2008-01-01",
-    "to": "2026-11-24"
+    "to": "2026-11-29"
   },
-  "observed_on": "2026-11-24",
+  "observed_on": "2026-11-29",
   "collected_with": "gitbonsai 0.6.1",
   "language_colors": {
     "C": "#555555",
